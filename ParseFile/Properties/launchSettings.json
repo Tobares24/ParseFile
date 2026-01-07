@@ -1,0 +1,14 @@
+﻿{
+  "$schema": "http://json.schemastore.org/launchsettings.json",
+  "profiles": {
+    "ParseFile": {
+      "commandName": "Project",
+      "dotnetRunMessages": true,
+      "environmentVariables": {
+        "DOTNET_ENVIRONMENT": "Development",
+        "PATH_INCOMING_FILES": "C:\\incoming",
+        "PATH_CSV_EXPORT_FILE": "C:\\exports"
+      }
+    }
+  }
+}
